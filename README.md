@@ -1,16 +1,20 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Viego1v9/Viego1v9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hey there, I'm **Vis**!
 
-Here are some ideas to get you started:
+I know MATLAB and currently I'm learning Python for ML and C++ for HPC.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Subjects that I find interesting are:
+
+*Physics, Math (Applied or Abstract) and Cybernetics*
+
+Right now I'm trying to familiarize myself with Python
+
+so later i can start an ML project.
+
+### Favorite bands
+Violent Vira • Sum 41 • Blink-182 • Green Day
+
+**Have a nice day! :)**
+
+</div>
