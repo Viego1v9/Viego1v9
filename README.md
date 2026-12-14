@@ -12,8 +12,8 @@ Right now I'm trying to familiarize myself with Python
 
 so later i can start an ML project.
 
-### Favorite bands
-Violent Vira • Sum 41 • Blink-182 • Green Day
+[### Spotify playlist
+https://open.spotify.com/playlist/52ZnI4UFDLOozBRNJLntqA?si=3727b2bd4c5c42e4
 
 **Have a nice day! :)**
 
